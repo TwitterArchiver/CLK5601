@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1838527847570509826",
+    "conversation_id": "2126207733619913148",
+    "created_at": "2026-11-28T05:00:25.000Z",
+    "display_text_range": [
+      14,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T06:00:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126541701015822619"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2013777336802656256",
+          "start": 0,
+          "username": "motozuke2007"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126541701015822619",
+    "in_reply_to_user_id": "2013777336802656256",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126207733619913148",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@motozuke2007 高质量人类（）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1838527847570509826",
+        "conversation_id": "2126207733619913148",
+        "created_at": "2026-11-28T05:00:25.000Z",
+        "display_text_range": [
+          14,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T06:00:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126541701015822619"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2013777336802656256",
+              "start": 0,
+              "username": "motozuke2007"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126541701015822619",
+        "in_reply_to_user_id": "2013777336802656256",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126207733619913148",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@motozuke2007 高质量人类（）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2013777336802656256",
+        "conversation_id": "2126207733619913148",
+        "created_at": "2026-11-27T06:53:21.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:53:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126207733619913148"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "From breaking news and entertainment to sports and politics, get the full story with all the live commentary.",
+              "display_url": "x.com/i/chat/group_j…",
+              "end": 80,
+              "expanded_url": "https://x.com/i/chat/group_join/g2125158755243544843/o99GPv4WLd",
+              "images": [
+                {
+                  "height": 1024,
+                  "url": "https://pbs.twimg.com/news_img/2124724479733473280/3ArJppA1?format=png&name=orig",
+                  "width": 1024
+                },
+                {
+                  "height": 150,
+                  "url": "https://pbs.twimg.com/news_img/2124724479733473280/3ArJppA1?format=png&name=150x150",
+                  "width": 150
+                }
+              ],
+              "start": 57,
+              "status": 200,
+              "title": "X. It’s what’s happening",
+              "unwound_url": "https://x.com/",
+              "url": "https://t.co/a4obkHg2lh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126207733619913148",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 11,
+          "impression_count": 9777,
+          "like_count": 74,
+          "quote_count": 0,
+          "reply_count": 47,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "1000个申请里有500个没有帖子，250个男娘，50个顺男，200个mtf，能不能来点高质量mtf🏳️‍⚧️🍥 https://t.co/a4obkHg2lh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-24T10:36:21.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "歪比巴卜 / 不定时emo / 神秘友跨人 / 懒王 / 唉 / hrt2025.9.14 /\n不追求互fo，一般是fo感兴趣或喜欢的人（但是因为感兴趣的太多，看不过来）/ “豆腐心”不是“刀子嘴”的理由，伤人就是会伤人",
+        "id": "1838527847570509826",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2126541701015822619",
+        "name": "闭梦网",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838527847570509826/1783729576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847667087604666371/UNkMApoH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 658,
+          "following_count": 1949,
+          "like_count": 7996,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 564
+        },
+        "url": "",
+        "username": "CLK5601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-21T00:55:15.000Z",
+        "description": "栗芙的小糖铺🍬开张啦！！！\n雌：韩补，德贴，5倍自制凝胶，庚酸雌二醇\n抗雄：100色\ntg 号https://t.co/xpHkeZMnB4\n微信：motozuke2007\nqq：2538657742\n老婆@Patrick_Cream\n姐姐@g1_stay",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 103,
+                "username": "Patrick_Cream"
+              },
+              {
+                "end": 128,
+                "start": 120,
+                "username": "g1_stay"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/motozuke2007",
+                "end": 70,
+                "expanded_url": "https://t.me/motozuke2007",
+                "start": 47,
+                "url": "https://t.co/xpHkeZMnB4"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/motozuke2007",
+                "end": 23,
+                "expanded_url": "https://t.me/motozuke2007",
+                "start": 0,
+                "url": "https://t.co/xpHkeZMnB4"
+              }
+            ]
+          }
+        },
+        "id": "2013777336802656256",
+        "is_identity_verified": false,
+        "location": "山西运城",
+        "most_recent_tweet_id": "2126524048360497520",
+        "name": "栗芙🍥｜糖商🍬",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2013777336802656256/1794938619",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121154470704783360/-LOePsHS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1411,
+          "following_count": 1199,
+          "like_count": 908,
+          "listed_count": 1,
+          "media_count": 129,
+          "tweet_count": 842
+        },
+        "url": "https://t.co/xpHkeZMnB4",
+        "username": "motozuke2007",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

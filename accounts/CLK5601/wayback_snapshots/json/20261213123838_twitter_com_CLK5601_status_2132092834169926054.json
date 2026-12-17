@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1838527847570509826",
+    "conversation_id": "2132092834169926054",
+    "created_at": "2026-12-13T12:38:38.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-13T13:38:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2132092834169926054"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1376372423940001793",
+          "start": 3,
+          "username": "radission123"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "t.co/j7",
+          "end": 139,
+          "start": 124,
+          "url": "https://t.co/j7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2132092834169926054",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 28
+    },
+    "referenced_tweets": [
+      {
+        "id": "2131785105349955820",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @radission123: 不是没搞错吧？\n我们为梁杰才奔走呼吁了这么多天，怎么一下子成了你们给共和党和MAGA的投名状？成了反LGBT和兜售保守主义的筹码？表面“StopAsianHate”，背地里简中黄男早就和和劳保白男拥吻在一起了😅 https://t.co/j7…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 462,
+        "media_key": "3_2131784173002391552",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZWeaSGbgAAoCLN.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1838527847570509826",
+        "conversation_id": "2132092834169926054",
+        "created_at": "2026-12-13T12:38:38.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-13T13:38:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2132092834169926054"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1376372423940001793",
+              "start": 3,
+              "username": "radission123"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "t.co/j7",
+              "end": 139,
+              "start": 124,
+              "url": "https://t.co/j7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2132092834169926054",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2131785105349955820",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @radission123: 不是没搞错吧？\n我们为梁杰才奔走呼吁了这么多天，怎么一下子成了你们给共和党和MAGA的投名状？成了反LGBT和兜售保守主义的筹码？表面“StopAsianHate”，背地里简中黄男早就和和劳保白男拥吻在一起了😅 https://t.co/j7…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2131784173002391552"
+          ]
+        },
+        "author_id": "1376372423940001793",
+        "conversation_id": "2131785105349955820",
+        "created_at": "2026-12-12T16:15:50.000Z",
+        "display_text_range": [
+          0,
+          105
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-12T17:15:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2131785105349955820"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/j72vEltVq5",
+              "end": 129,
+              "expanded_url": "https://x.com/radission123/status/2131785105349955820/photo/1",
+              "media_key": "3_2131784173002391552",
+              "start": 106,
+              "url": "https://t.co/j72vEltVq5"
+            },
+            {
+              "display_url": "x.com/liangzaolove/s…",
+              "end": 153,
+              "expanded_url": "https://twitter.com/liangzaolove/status/2130696626112954460",
+              "start": 130,
+              "url": "https://t.co/owhkLUuTIY"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2131785105349955820",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2131784173002391552"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 10276,
+          "like_count": 462,
+          "quote_count": 1,
+          "reply_count": 16,
+          "retweet_count": 28
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130696626112954460",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "不是没搞错吧？\n我们为梁杰才奔走呼吁了这么多天，怎么一下子成了你们给共和党和MAGA的投名状？成了反LGBT和兜售保守主义的筹码？表面“StopAsianHate”，背地里简中黄男早就和和劳保白男拥吻在一起了😅 https://t.co/j72vEltVq5 https://t.co/owhkLUuTIY"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-24T10:36:21.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "歪比巴卜 / 不定时emo / 神秘友跨人 / 懒王 / 唉 / hrt2025.9.14 /\n不追求互fo，一般是fo感兴趣或喜欢的人（但是因为感兴趣的太多，看不过来）/ “豆腐心”不是“刀子嘴”的理由，伤人就是会伤人",
+        "id": "1838527847570509826",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2132092834169926054",
+        "name": "闭梦网",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838527847570509826/1783729576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847667087604666371/UNkMApoH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 656,
+          "following_count": 1946,
+          "like_count": 8131,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 575
+        },
+        "url": "",
+        "username": "CLK5601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-03-29T03:15:47.000Z",
+        "description": "爱所有生活在这片土地上的性少数。🌈\n每一条贴文都是我的肺腑之言",
+        "id": "1376372423940001793",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2131992702308974888",
+        "name": "Radission123",
+        "pinned_tweet_id": "2116577597102731637",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1376372423940001793/1792838899",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109647586336632832/gFDsjMLg_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1828,
+          "following_count": 382,
+          "like_count": 12090,
+          "listed_count": 3,
+          "media_count": 159,
+          "tweet_count": 830
+        },
+        "url": "",
+        "username": "radission123",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1838527847570509826",
+    "conversation_id": "2129795084858351748",
+    "created_at": "2026-12-07T08:28:09.000Z",
+    "display_text_range": [
+      8,
+      9
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-07T09:28:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2129855468118089748"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 7,
+          "id": "2045224199120191488",
+          "start": 0,
+          "username": "qwqcon"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129855468118089748",
+    "in_reply_to_user_id": "2045224199120191488",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129795084858351748",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@qwqcon 😰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1838527847570509826",
+        "conversation_id": "2129795084858351748",
+        "created_at": "2026-12-07T08:28:09.000Z",
+        "display_text_range": [
+          8,
+          9
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T09:28:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129855468118089748"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 7,
+              "id": "2045224199120191488",
+              "start": 0,
+              "username": "qwqcon"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129855468118089748",
+        "in_reply_to_user_id": "2045224199120191488",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129795084858351748",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@qwqcon 😰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2045224199120191488",
+        "conversation_id": "2129795084858351748",
+        "created_at": "2026-12-07T04:28:12.000Z",
+        "display_text_range": [
+          0,
+          11
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-07T05:28:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2129795084858351748"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2129795084858351748",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1203,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 14,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "你們想看我做精液料理嗎"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-24T10:36:21.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "歪比巴卜 / 不定时emo / 神秘友跨人 / 懒王 / 唉 / hrt2025.9.14 /\n不追求互fo，一般是fo感兴趣或喜欢的人（但是因为感兴趣的太多，看不过来）/ “豆腐心”不是“刀子嘴”的理由，伤人就是会伤人",
+        "id": "1838527847570509826",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2129855468118089748",
+        "name": "闭梦网",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838527847570509826/1783729576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847667087604666371/UNkMApoH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 665,
+          "following_count": 1955,
+          "like_count": 8095,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 574
+        },
+        "url": "",
+        "username": "CLK5601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-17T19:34:04.000Z",
+        "description": "09生┆🍥 HRT 2026/2/21┆洛天依すき\n心の傷回復中 🤕┆迷惑なDMは無視します\n友達 @luoaowoo┆猫 @Progynocat 🐾\n気に入ったらフォローしてね、お願い🥺",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 59,
+                "start": 50,
+                "username": "luoaowoo"
+              },
+              {
+                "end": 73,
+                "start": 62,
+                "username": "Progynocat"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "threads.com/@qwqcon520",
+                "end": 23,
+                "expanded_url": "http://www.threads.com/@qwqcon520",
+                "start": 0,
+                "url": "https://t.co/0bydK1zXbJ"
+              }
+            ]
+          }
+        },
+        "id": "2045224199120191488",
+        "is_identity_verified": false,
+        "location": "Your WiFi ",
+        "most_recent_tweet_id": "2129843662100316390",
+        "name": "浅葱🏳️‍⚧️",
+        "pinned_tweet_id": "2129735752707944959",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2045224199120191488/1794970924",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2122876526630936576/hDyNN_if_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1765,
+          "following_count": 1194,
+          "like_count": 3625,
+          "listed_count": 1,
+          "media_count": 170,
+          "tweet_count": 2476
+        },
+        "url": "https://t.co/0bydK1zXbJ",
+        "username": "qwqcon",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

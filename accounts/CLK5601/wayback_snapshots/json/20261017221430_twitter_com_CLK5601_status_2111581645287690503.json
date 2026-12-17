@@ -1,0 +1,221 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1838527847570509826",
+    "conversation_id": "2111580295354822937",
+    "created_at": "2026-10-17T22:14:30.000Z",
+    "display_text_range": [
+      15,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T23:14:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111581645287690503"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1236685274907906049",
+          "start": 0,
+          "username": "jiafeimao3591"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111581645287690503",
+    "in_reply_to_user_id": "1236685274907906049",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111580295354822937",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@jiafeimao3591 唉，抱抱"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1838527847570509826",
+        "conversation_id": "2111580295354822937",
+        "created_at": "2026-10-17T22:14:30.000Z",
+        "display_text_range": [
+          15,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T23:14:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111581645287690503"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1236685274907906049",
+              "start": 0,
+              "username": "jiafeimao3591"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111581645287690503",
+        "in_reply_to_user_id": "1236685274907906049",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111580295354822937",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@jiafeimao3591 唉，抱抱"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1236685274907906049",
+        "conversation_id": "2111580295354822937",
+        "created_at": "2026-10-17T22:09:08.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T23:09:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111580295354822937"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111580295354822937",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "坏猫昨天死掉了。我回到家的时候已经没有了呼吸，卧室里是满地的尿和屎。我收拾了一下，把她的尸体装进黑色塑料垃圾袋扔掉了。我竟然没有感到难过，只是早晨起来的时候觉得家里少了些什么，一种巨大的不真实感袭来，让我觉得有些头晕目眩。坏猫是我从一家猫咖买回来的。买回来的时候她就是有很多慢性病的状态，但那时候我不知道，没多久那家猫咖就倒闭了，想找人也找不到了。之前带她去宠物医院，花了1k多块做了检查，医生给我列出的病我听着都觉得头痛。全治好+住院得一两万块钱。即使我有这个钱，我也做不到花一两万块钱去治猫，只能把猫带回家静养，直到去世。我不是一个好妈妈，照顾不好小猫，我连自己都照顾不好，庆幸我没有办法生孩子，不然真不知道得养成什么样子。猫生太苦，下辈子不要再来这个世界了好喵😭😭😭"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "坏猫昨天死掉了。我回到家的时候已经没有了呼吸，卧室里是满地的尿和屎。我收拾了一下，把她的尸体装进黑色塑料垃圾袋扔掉了。我竟然没有感到难过，只是早晨起来的时候觉得家里少了些什么，一种巨大的不真实感袭来，让我觉得有些头晕目眩。坏猫是我从一家猫咖买回来的。买回来的时候她就是有很多慢性病"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-24T10:36:21.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "歪比巴卜 / 不定时emo / 神秘友跨人 / 懒王 / 唉 / hrt2025.9.14 /\n不追求互fo，一般是fo感兴趣或喜欢的人（但是因为感兴趣的太多，看不过来）/ “豆腐心”不是“刀子嘴”的理由，伤人就是会伤人",
+        "id": "1838527847570509826",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2111581645287690503",
+        "name": "闭梦网",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838527847570509826/1783729576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847667087604666371/UNkMApoH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 648,
+          "following_count": 1952,
+          "like_count": 7398,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 520
+        },
+        "url": "",
+        "username": "CLK5601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2020-03-08T16:09:47.000Z",
+        "description": "🏳️‍🌈mtf/药娘/跨性别女🏳️‍⚧️/transles/只喜欢同类，男性勿扰/同类可面基/无证hrt中/荷兰生活6年，现居长春/曾经的化竞党/吉林省省一/JLU化学本科/语言爱好者/法语学习ing/旅游，音乐/已打卡30+国家/声乐学习3年+/美剧爱好者/精神状态不稳定，疯批一个",
+        "id": "1236685274907906049",
+        "is_identity_verified": false,
+        "location": "The Netherlands",
+        "most_recent_tweet_id": "2111580295354822937",
+        "name": "🏳️‍⚧️坏猪宝宝🐷🍥",
+        "pinned_tweet_id": "2108489814479618226",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1236685274907906049/1787525732",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2091658982029160448/38I_e0Vq_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1585,
+          "following_count": 835,
+          "like_count": 3128,
+          "listed_count": 6,
+          "media_count": 279,
+          "tweet_count": 3910
+        },
+        "url": "",
+        "username": "jiafeimao3591",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

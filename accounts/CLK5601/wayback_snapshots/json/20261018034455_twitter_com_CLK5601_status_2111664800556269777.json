@@ -1,0 +1,409 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2111661724357304320",
+        "3_2111661724336345088",
+        "3_2111661724344688640"
+      ],
+      "media_source_tweet_id": [
+        "2111661730917199996",
+        "2111661730917199996",
+        "2111661730917199996"
+      ]
+    },
+    "author_id": "1838527847570509826",
+    "conversation_id": "2111664800556269777",
+    "created_at": "2026-10-18T03:44:55.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-18T04:44:55.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111664800556269777"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2036340584844337152",
+          "start": 3,
+          "username": "siryrkagisago21"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/86QVdF8InO",
+          "end": 57,
+          "expanded_url": "https://x.com/siryrkagisago21/status/2111661730917199996/photo/1",
+          "media_key": "3_2111661724357304320",
+          "start": 34,
+          "url": "https://t.co/86QVdF8InO"
+        },
+        {
+          "display_url": "pic.x.com/86QVdF8InO",
+          "end": 57,
+          "expanded_url": "https://x.com/siryrkagisago21/status/2111661730917199996/photo/1",
+          "media_key": "3_2111661724336345088",
+          "start": 34,
+          "url": "https://t.co/86QVdF8InO"
+        },
+        {
+          "display_url": "pic.x.com/86QVdF8InO",
+          "end": 57,
+          "expanded_url": "https://x.com/siryrkagisago21/status/2111661730917199996/photo/1",
+          "media_key": "3_2111661724344688640",
+          "start": 34,
+          "url": "https://t.co/86QVdF8InO"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111664800556269777",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2111661724357304320"
+      },
+      {
+        "media_key": "3_2111661724336345088"
+      },
+      {
+        "media_key": "3_2111661724344688640"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111661730917199996",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @siryrkagisago21: 有没有善心人捐款资助🙏🥺 https://t.co/86QVdF8InO"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1979,
+        "media_key": "3_2111661724357304320",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4hJnYbIAAXxvO.jpg",
+        "width": 1433
+      },
+      {
+        "height": 1820,
+        "media_key": "3_2111661724336345088",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4hJnTbUAATsdw.jpg",
+        "width": 1170
+      },
+      {
+        "height": 969,
+        "media_key": "3_2111661724344688640",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU4hJnVaoAAw6LC.jpg",
+        "width": 1206
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111661724357304320",
+            "3_2111661724336345088",
+            "3_2111661724344688640"
+          ],
+          "media_source_tweet_id": [
+            "2111661730917199996",
+            "2111661730917199996",
+            "2111661730917199996"
+          ]
+        },
+        "author_id": "1838527847570509826",
+        "conversation_id": "2111664800556269777",
+        "created_at": "2026-10-18T03:44:55.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T04:44:55.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111664800556269777"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2036340584844337152",
+              "start": 3,
+              "username": "siryrkagisago21"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/86QVdF8InO",
+              "end": 57,
+              "expanded_url": "https://x.com/siryrkagisago21/status/2111661730917199996/photo/1",
+              "media_key": "3_2111661724357304320",
+              "start": 34,
+              "url": "https://t.co/86QVdF8InO"
+            },
+            {
+              "display_url": "pic.x.com/86QVdF8InO",
+              "end": 57,
+              "expanded_url": "https://x.com/siryrkagisago21/status/2111661730917199996/photo/1",
+              "media_key": "3_2111661724336345088",
+              "start": 34,
+              "url": "https://t.co/86QVdF8InO"
+            },
+            {
+              "display_url": "pic.x.com/86QVdF8InO",
+              "end": 57,
+              "expanded_url": "https://x.com/siryrkagisago21/status/2111661730917199996/photo/1",
+              "media_key": "3_2111661724344688640",
+              "start": 34,
+              "url": "https://t.co/86QVdF8InO"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111664800556269777",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111661724357304320"
+          },
+          {
+            "media_key": "3_2111661724336345088"
+          },
+          {
+            "media_key": "3_2111661724344688640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111661730917199996",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @siryrkagisago21: 有没有善心人捐款资助🙏🥺 https://t.co/86QVdF8InO"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111661724357304320",
+            "3_2111661724336345088",
+            "3_2111661724344688640"
+          ]
+        },
+        "author_id": "2036340584844337152",
+        "conversation_id": "2111661730917199996",
+        "created_at": "2026-10-18T03:32:44.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T04:32:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111661730917199996"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/86QVdF8InO",
+              "end": 36,
+              "expanded_url": "https://x.com/siryrkagisago21/status/2111661730917199996/photo/1",
+              "media_key": "3_2111661724357304320",
+              "start": 13,
+              "url": "https://t.co/86QVdF8InO"
+            },
+            {
+              "display_url": "pic.x.com/86QVdF8InO",
+              "end": 36,
+              "expanded_url": "https://x.com/siryrkagisago21/status/2111661730917199996/photo/1",
+              "media_key": "3_2111661724336345088",
+              "start": 13,
+              "url": "https://t.co/86QVdF8InO"
+            },
+            {
+              "display_url": "pic.x.com/86QVdF8InO",
+              "end": 36,
+              "expanded_url": "https://x.com/siryrkagisago21/status/2111661730917199996/photo/1",
+              "media_key": "3_2111661724344688640",
+              "start": 13,
+              "url": "https://t.co/86QVdF8InO"
+            },
+            {
+              "display_url": "x.com/astrioia/statu…",
+              "end": 60,
+              "expanded_url": "https://twitter.com/astrioia/status/2111282170593701928",
+              "start": 37,
+              "url": "https://t.co/S2aGec8PH0"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111661730917199996",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111661724357304320"
+          },
+          {
+            "media_key": "3_2111661724336345088"
+          },
+          {
+            "media_key": "3_2111661724344688640"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 9,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111282170593701928",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "有没有善心人捐款资助🙏🥺 https://t.co/86QVdF8InO https://t.co/S2aGec8PH0"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-24T10:36:21.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "歪比巴卜 / 不定时emo / 神秘友跨人 / 懒王 / 唉 / hrt2025.9.14 /\n不追求互fo，一般是fo感兴趣或喜欢的人（但是因为感兴趣的太多，看不过来）/ “豆腐心”不是“刀子嘴”的理由，伤人就是会伤人",
+        "id": "1838527847570509826",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2111664800556269777",
+        "name": "闭梦网",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838527847570509826/1783729576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847667087604666371/UNkMApoH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 649,
+          "following_count": 1953,
+          "like_count": 7403,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 521
+        },
+        "url": "",
+        "username": "CLK5601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-24T07:17:24.000Z",
+        "description": "中国人｜可以叫我小汐｜民主社会主义🚩｜顺友LGBTQ+🏳️‍🌈｜被诊断强迫症｜目前喜欢听凯尔特民谣☘️🪈🪉｜想尝试社交但比较胆怯孤僻🥺",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/arhtijyhu317",
+                "end": 23,
+                "expanded_url": "https://ngl.link/arhtijyhu317",
+                "start": 0,
+                "url": "https://t.co/DFTNY86xew"
+              }
+            ]
+          }
+        },
+        "id": "2036340584844337152",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111661730917199996",
+        "name": "小汐",
+        "pinned_tweet_id": "2061031196977730000",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2097701404605665280/5pxql2eX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 195,
+          "following_count": 216,
+          "like_count": 3273,
+          "listed_count": 0,
+          "media_count": 65,
+          "tweet_count": 3388
+        },
+        "url": "https://t.co/DFTNY86xew",
+        "username": "siryrkagisago21",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

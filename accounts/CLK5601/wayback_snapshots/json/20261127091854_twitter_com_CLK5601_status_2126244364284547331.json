@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1838527847570509826",
+    "conversation_id": "2126195162812747892",
+    "created_at": "2026-11-27T09:18:54.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T10:18:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126244364284547331"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "805087233640275968",
+          "start": 0,
+          "username": "TKNS_kanatsu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126244364284547331",
+    "in_reply_to_user_id": "805087233640275968",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126195162812747892",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TKNS_kanatsu 生日快乐呀"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3024,
+        "media_key": "3_2126195152054296576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYHDOclaoAAuCtj.jpg",
+        "width": 1436
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1838527847570509826",
+        "conversation_id": "2126195162812747892",
+        "created_at": "2026-11-27T09:18:54.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T10:18:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126244364284547331"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "805087233640275968",
+              "start": 0,
+              "username": "TKNS_kanatsu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126244364284547331",
+        "in_reply_to_user_id": "805087233640275968",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126195162812747892",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TKNS_kanatsu 生日快乐呀"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2126195152054296576"
+          ]
+        },
+        "author_id": "805087233640275968",
+        "conversation_id": "2126195162812747892",
+        "created_at": "2026-11-27T06:03:24.000Z",
+        "display_text_range": [
+          0,
+          5
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T07:03:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126195162812747892"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/uykFMg7bpz",
+              "end": 29,
+              "expanded_url": "https://x.com/TKNS_kanatsu/status/2126195162812747892/photo/1",
+              "media_key": "3_2126195152054296576",
+              "start": 6,
+              "url": "https://t.co/uykFMg7bpz"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126195162812747892",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2126195152054296576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1362,
+          "like_count": 102,
+          "quote_count": 0,
+          "reply_count": 34,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "生日快乐w https://t.co/uykFMg7bpz"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-24T10:36:21.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "歪比巴卜 / 不定时emo / 神秘友跨人 / 懒王 / 唉 / hrt2025.9.14 /\n不追求互fo，一般是fo感兴趣或喜欢的人（但是因为感兴趣的太多，看不过来）/ “豆腐心”不是“刀子嘴”的理由，伤人就是会伤人",
+        "id": "1838527847570509826",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2126244364284547331",
+        "name": "闭梦网",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838527847570509826/1783729576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847667087604666371/UNkMApoH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 656,
+          "following_count": 1947,
+          "like_count": 7946,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 559
+        },
+        "url": "",
+        "username": "CLK5601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2016-12-03T16:32:09.000Z",
+        "description": "～喜歡世間可愛的一切～\n還有戀人：@wuyucaicai_\n可以委托需🚪50",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 29,
+                "start": 17,
+                "username": "wuyucaicai_"
+              }
+            ]
+          }
+        },
+        "id": "805087233640275968",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2126195162812747892",
+        "name": "假夏夏_",
+        "pinned_tweet_id": "1887520864603939016",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/805087233640275968/1641230261",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1704192465010663424/Dyhczi_h_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 27338,
+          "following_count": 358,
+          "like_count": 9713,
+          "listed_count": 89,
+          "media_count": 275,
+          "tweet_count": 2589
+        },
+        "url": "",
+        "username": "TKNS_kanatsu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

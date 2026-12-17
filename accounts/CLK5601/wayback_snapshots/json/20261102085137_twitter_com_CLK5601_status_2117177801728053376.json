@@ -1,0 +1,309 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1838527847570509826",
+    "conversation_id": "2117141624266625458",
+    "created_at": "2026-11-02T08:51:37.000Z",
+    "display_text_range": [
+      20,
+      29
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-02T09:51:37.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117177801728053376"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2017878602164088832",
+          "start": 0,
+          "username": "xyu1182202"
+        },
+        {
+          "end": 19,
+          "id": "2028007139588116485",
+          "start": 12,
+          "username": "72ZL72"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117177801728053376",
+    "in_reply_to_user_id": "2017878602164088832",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117141624266625458",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xyu1182202 @72ZL72 唉，希望没事。。。"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 610,
+        "media_key": "3_2117141611943731200",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWGZFDcaoAAPri7.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1838527847570509826",
+        "conversation_id": "2117141624266625458",
+        "created_at": "2026-11-02T08:51:37.000Z",
+        "display_text_range": [
+          20,
+          29
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T09:51:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117177801728053376"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2017878602164088832",
+              "start": 0,
+              "username": "xyu1182202"
+            },
+            {
+              "end": 19,
+              "id": "2028007139588116485",
+              "start": 12,
+              "username": "72ZL72"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117177801728053376",
+        "in_reply_to_user_id": "2017878602164088832",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117141624266625458",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xyu1182202 @72ZL72 唉，希望没事。。。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2117141611943731200"
+          ]
+        },
+        "author_id": "2017878602164088832",
+        "conversation_id": "2117141624266625458",
+        "created_at": "2026-11-02T06:27:52.000Z",
+        "display_text_range": [
+          0,
+          13
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-02T07:27:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117141624266625458"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "2028007139588116485",
+              "start": 3,
+              "username": "72ZL72"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/mNM541iZgt",
+              "end": 37,
+              "expanded_url": "https://x.com/xyu1182202/status/2117141624266625458/photo/1",
+              "media_key": "3_2117141611943731200",
+              "start": 14,
+              "url": "https://t.co/mNM541iZgt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117141624266625458",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2117141611943731200"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 2140,
+          "like_count": 27,
+          "quote_count": 1,
+          "reply_count": 4,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "讣告\n@72ZL72 失踪 https://t.co/mNM541iZgt"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-24T10:36:21.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "歪比巴卜 / 不定时emo / 神秘友跨人 / 懒王 / 唉 / hrt2025.9.14 /\n不追求互fo，一般是fo感兴趣或喜欢的人（但是因为感兴趣的太多，看不过来）/ “豆腐心”不是“刀子嘴”的理由，伤人就是会伤人",
+        "id": "1838527847570509826",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2117177801728053376",
+        "name": "闭梦网",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838527847570509826/1783729576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847667087604666371/UNkMApoH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 647,
+          "following_count": 1945,
+          "like_count": 7691,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 531
+        },
+        "url": "",
+        "username": "CLK5601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-01T08:32:11.000Z",
+        "description": "😿😿😿",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/xiyue48027",
+                "end": 23,
+                "expanded_url": "http://ngl.link/xiyue48027",
+                "start": 0,
+                "url": "https://t.co/uLGrCxGoiH"
+              }
+            ]
+          }
+        },
+        "id": "2017878602164088832",
+        "is_identity_verified": false,
+        "location": "Proxima Centauri",
+        "most_recent_tweet_id": "2117145432182899172",
+        "name": "曦月🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2085767956261433495",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2017878602164088832/1792420041",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112188858045710337/Qv5szXKx_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 887,
+          "following_count": 1076,
+          "like_count": 5426,
+          "listed_count": 2,
+          "media_count": 93,
+          "tweet_count": 6913
+        },
+        "url": "https://t.co/uLGrCxGoiH",
+        "username": "xyu1182202",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-01T07:19:29.000Z",
+        "description": "身高？ BMI20|?kg+丨 腰围85cm+丨MTF\n Solipsism+Quantum Immortality",
+        "id": "2028007139588116485",
+        "is_identity_verified": false,
+        "location": "ZL",
+        "most_recent_tweet_id": "2105678152009945540",
+        "name": "72🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2091810180015309279",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2028007139588116485/1787379959",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2111447420265762817/-x6Dm1d7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 254,
+          "following_count": 100,
+          "like_count": 465,
+          "listed_count": 1,
+          "media_count": 42,
+          "tweet_count": 129
+        },
+        "url": "",
+        "username": "72ZL72",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

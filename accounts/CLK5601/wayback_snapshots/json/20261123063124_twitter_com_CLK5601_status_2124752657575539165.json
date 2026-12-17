@@ -1,0 +1,276 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1838527847570509826",
+    "conversation_id": "2124752657575539165",
+    "created_at": "2026-11-23T06:31:24.000Z",
+    "display_text_range": [
+      0,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T07:31:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2124752657575539165"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/Reverix0x/stat…",
+          "end": 57,
+          "expanded_url": "https://twitter.com/Reverix0x/status/2123483015481532863",
+          "start": 34,
+          "url": "https://t.co/mxw8mIkelu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124752657575539165",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123483015481532863",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "引用贴里面的那些美丽国loser充分证明了为什么我们还需要这些节日 https://t.co/mxw8mIkelu"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1199,
+        "media_key": "3_2123482933336170496",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXggeigbYAAx2gx.jpg",
+        "width": 1312
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1838527847570509826",
+        "conversation_id": "2124752657575539165",
+        "created_at": "2026-11-23T06:31:24.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T07:31:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124752657575539165"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Reverix0x/stat…",
+              "end": 57,
+              "expanded_url": "https://twitter.com/Reverix0x/status/2123483015481532863",
+              "start": 34,
+              "url": "https://t.co/mxw8mIkelu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124752657575539165",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123483015481532863",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "引用贴里面的那些美丽国loser充分证明了为什么我们还需要这些节日 https://t.co/mxw8mIkelu"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2123482933336170496"
+          ]
+        },
+        "author_id": "2090775236090413056",
+        "conversation_id": "2123483015481532863",
+        "created_at": "2026-11-19T18:26:17.000Z",
+        "display_text_range": [
+          0,
+          22
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T19:26:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123483015481532863"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/eNxyAJK0OI",
+              "end": 46,
+              "expanded_url": "https://x.com/Reverix0x/status/2123483015481532863/photo/1",
+              "media_key": "3_2123482933336170496",
+              "start": 23,
+              "url": "https://t.co/eNxyAJK0OI"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123483015481532863",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2123482933336170496"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 416,
+          "impression_count": 380451,
+          "like_count": 4702,
+          "quote_count": 199,
+          "reply_count": 15,
+          "retweet_count": 528
+        },
+        "reply_settings": "following",
+        "text": "今天是跨性别纪念日 所有人默哀30秒 降半屏 https://t.co/eNxyAJK0OI"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2024-09-24T10:36:21.000Z",
+        "derived": {
+          "locations": [
+            {
+              "country_code": "AT",
+              "full_name": "Austria",
+              "geo": {
+                "coordinates": [
+                  13.33333,
+                  47.33333
+                ],
+                "type": "Point"
+              }
+            }
+          ]
+        },
+        "description": "歪比巴卜 / 不定时emo / 神秘友跨人 / 懒王 / 唉 / hrt2025.9.14 /\n不追求互fo，一般是fo感兴趣或喜欢的人（但是因为感兴趣的太多，看不过来）/ “豆腐心”不是“刀子嘴”的理由，伤人就是会伤人",
+        "id": "1838527847570509826",
+        "is_identity_verified": false,
+        "location": "地球",
+        "most_recent_tweet_id": "2124752657575539165",
+        "name": "闭梦网",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1838527847570509826/1783729576",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1847667087604666371/UNkMApoH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 649,
+          "following_count": 1940,
+          "like_count": 7891,
+          "listed_count": 0,
+          "media_count": 14,
+          "tweet_count": 546
+        },
+        "url": "",
+        "username": "CLK5601",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-21T12:17:15.000Z",
+        "description": "苦逼山东初三生\n老家在吉林市昌邑区\n\nFirend @hanyu_niu70434 | @bpmiea\nMtF🏳️‍⚧️|GAHT 2026.4.12|无证含糖🍥\n出柜2026/9/2 家暴党\n\ncpp/kotlin | OIer\n\n生日2012.1.5|体重55kg|身高169cm\n求fo|爱喝魔爪|ENTP-T",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 41,
+                "start": 26,
+                "username": "hanyu_niu70434"
+              },
+              {
+                "end": 51,
+                "start": 44,
+                "username": "bpmiea"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "github.com/Reverix0x/",
+                "end": 23,
+                "expanded_url": "https://github.com/Reverix0x/",
+                "start": 0,
+                "url": "https://t.co/AiI7MiOgaG"
+              }
+            ]
+          }
+        },
+        "id": "2090775236090413056",
+        "is_identity_verified": false,
+        "location": "Jinan Shizhong District",
+        "most_recent_tweet_id": "2124547355651575882",
+        "name": "Reverix0x🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2090775236090413056/1788453307",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090775297293705216/1Q1yp1Ep_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 701,
+          "following_count": 21,
+          "like_count": 983,
+          "listed_count": 25,
+          "media_count": 59,
+          "tweet_count": 641
+        },
+        "url": "https://t.co/AiI7MiOgaG",
+        "username": "Reverix0x",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
